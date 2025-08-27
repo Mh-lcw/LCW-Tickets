@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LCW Tickets - Política & Termos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background-color: #4a90e2;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #eee;
+        }
+        nav button {
+            background: none;
+            border: none;
+            padding: 15px 30px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        nav button.active {
+            background-color: #4a90e2;
+            color: white;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        section {
+            display: none;
+        }
+        section.active {
+            display: block;
+        }
+        h1, h2 {
+            color: #4a90e2;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #eee;
+            font-size: 14px;
+            color: #555;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LCW Tickets</h1>
+        <p>Política de Privacidade & Termos de Serviço</p>
+    </header>
+
+    <nav>
+        <button class="active" onclick="showTab('privacidade')">Política de Privacidade</button>
+        <button onclick="showTab('termos')">Termos de Serviço</button>
+    </nav>
+
+    <main>
+        <!-- Política de Privacidade -->
+        <section id="privacidade" class="active">
+            <h2>Política de Privacidade</h2>
+            <p>Bem-vindo à política de privacidade do <strong>LCW Tickets</strong>. Este documento descreve como coletamos, usamos e protegemos as informações dos usuários do nosso bot, que tem como objetivo facilitar denúncias e registros de brainrots raros em servidores Discord.</p>
+
+            <h2>1. Informações que coletamos</h2>
+            <p>O LCW Tickets não coleta informações pessoais sensíveis de forma direta. No entanto, podemos registrar:</p>
+            <ul>
+                <li>Nome de usuário do Discord e ID do usuário;</li>
+                <li>Mensagens enviadas no ticket para denúncias ou brainrots raros;</li>
+                <li>Data e hora de criação dos tickets.</li>
+            </ul>
+
+            <h2>2. Uso das informações</h2>
+            <p>As informações coletadas são usadas apenas para:</p>
+            <ul>
+                <li>Processar denúncias e brainrots raros;</li>
+                <li>Organizar tickets para melhor gerenciamento do servidor;</li>
+                <li>Evitar spam e uso indevido do sistema de tickets.</li>
+            </ul>
+
+            <h2>3. Compartilhamento de dados</h2>
+            <p>O LCW Tickets não compartilha informações pessoais com terceiros fora do servidor onde o bot está instalado, exceto quando necessário para cumprimento de exigências legais.</p>
+
+            <h2>4. Segurança</h2>
+            <p>Nosso bot adota medidas de segurança básicas para proteger os dados armazenados, incluindo criptografia de backups e acesso restrito apenas a administradores autorizados.</p>
+
+            <h2>5. Seus direitos</h2>
+            <p>Você tem direito a solicitar a exclusão ou correção das informações que o LCW Tickets possui sobre você. Para isso, entre em contato com o administrador do servidor onde o bot está instalado.</p>
+
+            <h2>6. Alterações na política</h2>
+            <p>Esta política pode ser atualizada periodicamente. Recomendamos que você revise este documento ocasionalmente para estar ciente de quaisquer mudanças.</p>
+
+            <h2>7. Contato</h2>
+            <p>Para dúvidas ou solicitações relacionadas à privacidade, contate o administrador do servidor ou envie uma mensagem ao suporte do LCW Tickets.</p>
+        </section>
+
+        <!-- Termos de Serviço -->
+        <section id="termos">
+            <h2>Termos de Serviço</h2>
+            <h2>1. Aceitação dos Termos</h2>
+            <p>Ao usar o bot <strong>LCW Tickets</strong>, você concorda com estes Termos de Serviço. Se você não concorda com algum termo, não utilize o bot.</p>
+
+            <h2>2. Uso do Bot</h2>
+            <p>O LCW Tickets é fornecido para facilitar a criação de tickets de denúncias e registro de brainrots raros em servidores Discord. Você concorda em utilizá-lo de forma ética e legal, sem violar regras do Discord ou leis locais.</p>
+
+            <h2>3. Responsabilidades do Usuário</h2>
+            <p>Você é responsável por:</p>
+            <ul>
+                <li>Fornecer informações verdadeiras ao criar tickets;</li>
+                <li>Não enviar conteúdo ilegal, ofensivo ou spam;</li>
+                <li>Respeitar os administradores do servidor e as regras internas;</li>
+                <li>Manter a segurança da sua conta do Discord.</li>
+            </ul>
+
+            <h2>4. Limitação de Responsabilidade</h2>
+            <p>O LCW Tickets não se responsabiliza por:</p>
+            <ul>
+                <li>Perdas ou danos causados por mau uso do bot;</li>
+                <li>Erros ou falhas temporárias do sistema do Discord;</li>
+                <li>Consequências de informações falsas ou denúncias indevidas enviadas pelos usuários.</li>
+            </ul>
+
+            <h2>5. Modificações</h2>
+            <p>Os termos de serviço podem ser alterados a qualquer momento. Alterações serão comunicadas no servidor onde o bot está instalado ou neste site. O uso contínuo do bot após mudanças significa que você concorda com os novos termos.</p>
+
+            <h2>6. Encerramento do Uso</h2>
+            <p>O administrador do servidor ou os desenvolvedores do LCW Tickets podem restringir ou encerrar o acesso de qualquer usuário que viole estes termos ou faça mau uso do bot.</p>
+
+            <h2>7. Contato</h2>
+            <p>Para dúvidas ou solicitações sobre os Termos de Serviço, entre em contato com o administrador do servidor ou com a equipe de suporte do LCW Tickets.</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 LCW Tickets. Todos os direitos reservados.
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('nav button').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('main section').forEach(sec => sec.classList.remove('active'));
+
+            document.querySelector(`nav button[onclick="showTab('${tabId}')"]`).classList.add('active');
+            document.getElementById(tabId).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
